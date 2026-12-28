@@ -5,7 +5,7 @@ from pathlib import Path
 
 # Set the title and favicon that appear in the Browser's tab bar.
 st.set_page_config(
-    page_title='Maths with advik',
+    page_title='mathamatics',
     page_icon=':apple:', # This is an emoji shortcode. Could be a URL too.
 )
 
